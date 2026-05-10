@@ -1,4 +1,4 @@
-const settingsButton = document.getElementById('settingsButton');
+﻿const settingsButton = document.getElementById('settingsButton');
 const settingsModal = document.getElementById('settingsModal');
 const closeModal = document.querySelector('.close');
 let pages = [];
@@ -34,7 +34,7 @@ let settings = {
         // --- Lembar 3 (data-page="2") ---
         { 
             image: './image/theend.jpg', // Menggantikan tbutvj.png (Index 4)
-            content: 'As long as you’re smiling, I’m happy. Stay happy, my love.' 
+            content: 'Selamat ulang tahun. Tuhan memberkati setiap langkah hidupmu, memberi kesehatan, sukacita, dan keberhasilan dalam segala hal yang kamu kerjakan.' 
         }
     ],
     enableBook: true,
@@ -377,7 +377,7 @@ function initializeDefaultSettings() {
             // --- Lembar 3 (data-page="2") ---
             { 
                 image: './image/photos/b5.png', // Menggantikan tbutvj.png (Index 4)
-                content: 'As long as you’re smiling, I’m happy. Stay happy, my love.' 
+                content: 'Selamat ulang tahun. Tuhan memberkati setiap langkah hidupmu, memberi kesehatan, sukacita, dan keberhasilan dalam segala hal yang kamu kerjakan.' 
             }
         ]
     };
