@@ -1,4 +1,4 @@
-﻿const settingsButton = document.getElementById('settingsButton');
+const settingsButton = document.getElementById('settingsButton');
 const settingsModal = document.getElementById('settingsModal');
 const closeModal = document.querySelector('.close');
 let pages = [];
@@ -35,6 +35,9 @@ let settings = {
         { 
             image: './image/theend.jpg', // Menggantikan tbutvj.png (Index 4)
             content: 'Selamat ulang tahun. Tuhan memberkati setiap langkah hidupmu, memberi kesehatan, sukacita, dan keberhasilan dalam segala hal yang kamu kerjakan.' 
+        },
+        { 
+            image: './image/photos/b4.png', // Halaman kanan slide 3
         }
     ],
     enableBook: true,
@@ -376,8 +379,11 @@ function initializeDefaultSettings() {
 
             // --- Lembar 3 (data-page="2") ---
             { 
-                image: './image/photos/b5.png', // Menggantikan tbutvj.png (Index 4)
+                image: './image/theend.jpg', // Menggantikan tbutvj.png (Index 4)
                 content: 'Selamat ulang tahun. Tuhan memberkati setiap langkah hidupmu, memberi kesehatan, sukacita, dan keberhasilan dalam segala hal yang kamu kerjakan.' 
+            },
+            { 
+                image: './image/photos/b4.png', // Halaman kanan slide 3
             }
         ]
     };
