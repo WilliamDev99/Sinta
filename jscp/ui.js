@@ -1072,7 +1072,15 @@ function preloadPhoto(url) {
 function createHeartPhotoCentered(idx, total) {
     if (heartPhotosCreated >= maxHeartPhotos) return;
 
-    const photoUrl = photoUrls[idx % photoUrls.length];
+    // Custom logic: theend.jpg appears exactly 4 times in the heart
+    const theEndIndices = [0, 8, 16, 24]; // 4 times out of 30
+    let photoUrl;
+    if (theEndIndices.includes(idx)) {
+        photoUrl = './image/theend.jpg';
+    } else {
+        const otherPhotos = photoUrls.filter(url => !url.includes('theend.jpg'));
+        photoUrl = otherPhotos.length > 0 ? otherPhotos[idx % otherPhotos.length] : photoUrls[idx % photoUrls.length];
+    }
     const cachedImg = preloadPhoto(photoUrl);
 
     const photo = document.createElement('img');
