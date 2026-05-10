@@ -1056,7 +1056,7 @@ function showFirework() {
 // 3. Tối ưu hóa hiệu ứng trái tim ảnh với throttling
 const photoCache = new Map();
 let heartPhotosCreated = 0;
-const maxHeartPhotos = 30;
+const maxHeartPhotos = 4;
 
 function preloadPhoto(url) {
     if (photoCache.has(url)) {
