@@ -34,7 +34,7 @@ let settings = {
         // --- Lembar 3 (data-page="2") ---
         { 
             image: './image/photos/b4.jpg', // Foto Nailaa (Index 4)
-            content: 'Semoga diumur yang sekarang semesta lebih berpihak yaa sama adekk, semoga bisa dapetin hal yang selama ini diperjuangin, semoga bahagia dan semoga itu selamanyaa!!<br><br>BEST WISHES FOR SPECIAL PEOPLE.' 
+            content: 'Semoga diumur yang sekarang semesta lebih berpihak yaa sama adekk, semoga bisa dapetin hal yang selama ini diperjuangin, semoga bahagia dan semoga itu selamanyaa!!\n\nBEST WISHES FOR SPECIAL PEOPLE.' 
         },
         { 
             image: './image/theend.jpg', // Halaman terakhir / penutup
@@ -380,7 +380,7 @@ function initializeDefaultSettings() {
             // --- Lembar 3 (data-page="2") ---
             { 
                 image: './image/photos/b4.jpg', // Foto Nailaa (Index 4)
-                content: 'Semoga diumur yang sekarang semesta lebih berpihak yaa sama adekk, semoga bisa dapetin hal yang selama ini diperjuangin, semoga bahagia dan semoga itu selamanyaa!!<br><br>BEST WISHES FOR SPECIAL PEOPLE.' 
+                content: 'Semoga diumur yang sekarang semesta lebih berpihak yaa sama adekk, semoga bisa dapetin hal yang selama ini diperjuangin, semoga bahagia dan semoga itu selamanyaa!!\n\nBEST WISHES FOR SPECIAL PEOPLE.' 
             },
             { 
                 image: './image/theend.jpg', // Halaman terakhir / penutup
