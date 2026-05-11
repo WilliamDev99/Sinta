@@ -9,7 +9,7 @@ let settings = {
     matrixText: 'HAPPYBIRTHDAY',
     matrixColor1: '#ff69b4', // Màu pink mẫu
     matrixColor2: '#ff1493', // Màu pink mẫu
-    sequence: 'HAPPY|BIRTHDAY|TO|PUTRI|❤',
+    sequence: 'HAPPY|BIRTHDAY|TO|NAILAA|❤',
     sequenceColor: '#ff69b4', // Màu pink mẫu
     gift: './image/happy3.gif',
     enableBook: true,
@@ -25,7 +25,7 @@ let settings = {
         // --- Lembar 2 (data-page="1") ---
         { 
             image: './image/photos/b2.jpg', // Menggantikan fjr3qh.png (Index 2)
-            content: 'Happy Birthday Putri 💗' 
+            content: 'Happy Birthday Nailaa 💗' 
         },
         { 
             image: './image/photos/b3.jpg', // Menggantikan 8u5tf7.png (Index 3)
@@ -33,7 +33,7 @@ let settings = {
 
         // --- Lembar 3 (data-page="2") ---
         { 
-            image: './image/photos/b4.jpg', // Foto Putri (Index 4)
+            image: './image/photos/b4.jpg', // Foto Nailaa (Index 4)
             content: 'Selamat ulang tahun. Tuhan memberkati setiap langkah hidupmu, memberi kesehatan, sukacita, dan keberhasilan dalam segala hal yang kamu kerjakan.' 
         },
         { 
@@ -352,7 +352,7 @@ function initializeDefaultSettings() {
         matrixText: 'HAPPYBIRTHDAY',
         matrixColor1: '#ff69b4', // Màu pink mẫu
         matrixColor2: '#ff1493', // Màu pink mẫu
-        sequence: 'HAPPY|BIRTHDAY|TO|PUTRI|❤',
+        sequence: 'HAPPY|BIRTHDAY|TO|NAILAA|❤',
         sequenceColor: '#ff69b4', // Màu pink mẫu
         gift: './image/happy3.gif',
         enableBook: true,
@@ -371,7 +371,7 @@ function initializeDefaultSettings() {
             // --- Lembar 2 (data-page="1") ---
             { 
                 image: './image/photos/b2.jpg', // Menggantikan fjr3qh.png (Index 2)
-                content: 'Happy Birthday Putri 💗' 
+                content: 'Happy Birthday Nailaa 💗' 
             },
             { 
                 image: './image/photos/b3.jpg', // Menggantikan 8u5tf7.png (Index 3)
@@ -379,7 +379,7 @@ function initializeDefaultSettings() {
 
             // --- Lembar 3 (data-page="2") ---
             { 
-                image: './image/photos/b4.jpg', // Foto Putri (Index 4)
+                image: './image/photos/b4.jpg', // Foto Nailaa (Index 4)
                 content: 'Selamat ulang tahun. Tuhan memberkati setiap langkah hidupmu, memberi kesehatan, sukacita, dan keberhasilan dalam segala hal yang kamu kerjakan.' 
             },
             { 
