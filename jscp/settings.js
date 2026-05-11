@@ -25,7 +25,7 @@ let settings = {
         // --- Lembar 2 (data-page="1") ---
         { 
             image: './image/photos/b2.jpg', // Menggantikan fjr3qh.png (Index 2)
-            content: 'Happy Birthday Nailaa 💗' 
+            content: 'HAPPY BIRTHDAY SAYANG<br>Hari ini adekk ulang tahunn.<br>Selamat bertambah usia, makin sabar dan kuat dan doa terbaik untuk adekk.' 
         },
         { 
             image: './image/photos/b3.jpg', // Menggantikan 8u5tf7.png (Index 3)
@@ -371,7 +371,7 @@ function initializeDefaultSettings() {
             // --- Lembar 2 (data-page="1") ---
             { 
                 image: './image/photos/b2.jpg', // Menggantikan fjr3qh.png (Index 2)
-                content: 'Happy Birthday Nailaa 💗' 
+                content: 'HAPPY BIRTHDAY SAYANG<br>Hari ini adekk ulang tahunn.<br>Selamat bertambah usia, makin sabar dan kuat dan doa terbaik untuk adekk.' 
             },
             { 
                 image: './image/photos/b3.jpg', // Menggantikan 8u5tf7.png (Index 3)
