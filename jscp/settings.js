@@ -25,7 +25,7 @@ let settings = {
         // --- Lembar 2 (data-page="1") ---
         { 
             image: './image/photos/b2.jpg', // Menggantikan fjr3qh.png (Index 2)
-            content: 'HAPPY BIRTHDAY SAYANG<br>Hari ini adekk ulang tahunn.<br>Selamat bertambah usia, makin sabar dan kuat dan doa terbaik untuk adekk.' 
+            content: 'HAPPY BIRTHDAY SAYANG Hari ini adekk ulang tahunn.Selamat bertambah usia, makin sabar dan kuat dan doa terbaik untuk adekk.' 
         },
         { 
             image: './image/photos/b3.jpg', // Menggantikan 8u5tf7.png (Index 3)
@@ -34,7 +34,7 @@ let settings = {
         // --- Lembar 3 (data-page="2") ---
         { 
             image: './image/photos/b4.jpg', // Foto Nailaa (Index 4)
-            content: 'Selamat ulang tahun. Tuhan memberkati setiap langkah hidupmu, memberi kesehatan, sukacita, dan keberhasilan dalam segala hal yang kamu kerjakan.' 
+            content: 'Semoga diumur yang sekarang semesta lebih berpihak yaa sama adekk, semoga bisa dapetin hal yang selama ini diperjuangin, semoga bahagia dan semoga itu selamanyaa!!<br><br>BEST WISHES FOR SPECIAL PEOPLE.' 
         },
         { 
             image: './image/theend.jpg', // Halaman terakhir / penutup
@@ -380,7 +380,7 @@ function initializeDefaultSettings() {
             // --- Lembar 3 (data-page="2") ---
             { 
                 image: './image/photos/b4.jpg', // Foto Nailaa (Index 4)
-                content: 'Selamat ulang tahun. Tuhan memberkati setiap langkah hidupmu, memberi kesehatan, sukacita, dan keberhasilan dalam segala hal yang kamu kerjakan.' 
+                content: 'Semoga diumur yang sekarang semesta lebih berpihak yaa sama adekk, semoga bisa dapetin hal yang selama ini diperjuangin, semoga bahagia dan semoga itu selamanyaa!!<br><br>BEST WISHES FOR SPECIAL PEOPLE.' 
             },
             { 
                 image: './image/theend.jpg', // Halaman terakhir / penutup
