@@ -9,7 +9,7 @@ let settings = {
     matrixText: 'HAPPYBIRTHDAY',
     matrixColor1: '#ff69b4', // Màu pink mẫu
     matrixColor2: '#ff1493', // Màu pink mẫu
-    sequence: 'HAPPY|BIRTHDAY|TO|NAILAA|❤',
+    sequence: 'HAPPY|BIRTHDAY|TO|SINTA|❤',
     sequenceColor: '#ff69b4', // Màu pink mẫu
     gift: './image/happy3.gif',
     enableBook: true,
@@ -19,22 +19,22 @@ let settings = {
             image: './image/theend.jpg', // Menggantikan bolsw2.png (Index 0)
         },
         { 
-            image: './image/photos/b1.jpg', // Menggantikan lhvuck.png (Index 1)
+            image: './image/photos/C1.jpeg', // Menggantikan lhvuck.png (Index 1)
         },
 
         // --- Lembar 2 (data-page="1") ---
         { 
-            image: './image/photos/b2.jpg', // Menggantikan fjr3qh.png (Index 2)
-            content: 'HAPPY BIRTHDAY SAYANG\nHari ini adekk ulang tahunn.\nSelamat bertambah usia, makin sabar dan kuat dan doa terbaik untuk adekk.' 
+            image: './image/photos/C2.jpeg', // Menggantikan fjr3qh.png (Index 2)
+            content: 'happy brithday sintaa,semoga kamu di pertemukan dengan hal-hal baik dan panjang umur sehat selalu,maaf cuman bisa lewat sini belum bisa secara real,next time bisa ketemu langsung\n\nby:sanjaya' 
         },
         { 
-            image: './image/photos/b3.jpg', // Menggantikan 8u5tf7.png (Index 3)
+            image: './image/photos/C3.jpeg', // Menggantikan 8u5tf7.png (Index 3)
         },
 
         // --- Lembar 3 (data-page="2") ---
         { 
-            image: './image/photos/b4.jpg', // Foto Nailaa (Index 4)
-            content: 'Semoga diumur yang sekarang semesta lebih berpihak yaa sama adekk, semoga bisa dapetin hal yang selama ini diperjuangin, semoga bahagia dan semoga itu selamanyaa!!\n\nBEST WISHES FOR SPECIAL PEOPLE.' 
+            image: './image/photos/C4.jpeg', // Foto Sinta Julia (Index 4)
+            content: 'di sela kesibukanmu masih ingat aku di bagian kecil pikirammu\ni love you forever' 
         },
         { 
             image: './image/theend.jpg', // Halaman terakhir / penutup
@@ -352,7 +352,7 @@ function initializeDefaultSettings() {
         matrixText: 'HAPPYBIRTHDAY',
         matrixColor1: '#ff69b4', // Màu pink mẫu
         matrixColor2: '#ff1493', // Màu pink mẫu
-        sequence: 'HAPPY|BIRTHDAY|TO|NAILAA|❤',
+        sequence: 'HAPPY|BIRTHDAY|TO|SINTA|❤',
         sequenceColor: '#ff69b4', // Màu pink mẫu
         gift: './image/happy3.gif',
         enableBook: true,
@@ -365,22 +365,22 @@ function initializeDefaultSettings() {
                 image: './image/theend.jpg', // Menggantikan bolsw2.png (Index 0)
             },
             { 
-                image: './image/photos/b1.jpg', // Menggantikan lhvuck.png (Index 1)
+                image: './image/photos/C1.jpeg', // Menggantikan lhvuck.png (Index 1)
             },
 
             // --- Lembar 2 (data-page="1") ---
             { 
-                image: './image/photos/b2.jpg', // Menggantikan fjr3qh.png (Index 2)
-                content: 'HAPPY BIRTHDAY SAYANG\nHari ini adekk ulang tahunn.\nSelamat bertambah usia, makin sabar dan kuat dan doa terbaik untuk adekk.' 
+                image: './image/photos/C2.jpeg', // Menggantikan fjr3qh.png (Index 2)
+                content: 'happy brithday sintaa,semoga kamu di pertemukan dengan hal-hal baik dan panjang umur sehat selalu,maaf cuman bisa lewat sini belum bisa secara real,next time bisa ketemu langsung\n\nby:sanjaya' 
             },
             { 
-                image: './image/photos/b3.jpg', // Menggantikan 8u5tf7.png (Index 3)
+                image: './image/photos/C3.jpeg', // Menggantikan 8u5tf7.png (Index 3)
             },
 
             // --- Lembar 3 (data-page="2") ---
             { 
-                image: './image/photos/b4.jpg', // Foto Nailaa (Index 4)
-                content: 'Semoga diumur yang sekarang semesta lebih berpihak yaa sama adekk, semoga bisa dapetin hal yang selama ini diperjuangin, semoga bahagia dan semoga itu selamanyaa!!\n\nBEST WISHES FOR SPECIAL PEOPLE.' 
+                image: './image/photos/C4.jpeg', // Foto Sinta Julia (Index 4)
+                content: 'di sela kesibukanmu masih ingat aku di bagian kecil pikirammu\ni love you forever' 
             },
             { 
                 image: './image/theend.jpg', // Halaman terakhir / penutup
